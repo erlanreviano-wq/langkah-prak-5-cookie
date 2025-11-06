@@ -1,0 +1,100 @@
+*{ 
+    box-sizing: border-box; 
+} 
+body{ 
+    font-family: Arial, Helvetica, sans-serif; 
+    margin: 0; 
+    /* Diubah dari biru tua ke lavender sangat muda/soft */
+    background-color: #F3E8FF; 
+} 
+.container{ 
+    display: flex; 
+    /* Saya perbaiki typo di sini: seharusnya 'flex-wrap' bukan 'flex-basis' */
+    flex-wrap: wrap; 
+    justify-content: center;
+} 
+.login-box{ 
+    margin-top: 150px; 
+    flex-basis: 400px; 
+    background: #fff; /* Tetap putih agar form mudah dibaca */
+    padding: 20px; 
+    border-radius: 10px; /* Tambahan kecil agar lebih soft */
+} 
+.login-box h2{ 
+    /* Border diubah ke ungu muda, teks ke ungu tua */
+    border-bottom: 1px solid #DCD0FF; 
+    color: #4F3A65; 
+    text-align: center; 
+    padding-bottom: 30px; 
+    margin: 0px 0px 20px; 
+} 
+input, select{ 
+    width: 100%; 
+    padding: 15px 20px; 
+    margin: 8px 0; 
+    /* Border diubah ke ungu muda */
+    border: 1px solid #DCD0FF; 
+    border-radius: 25px; 
+} 
+input[type=submit]{ 
+    /* Diubah ke warna ungu medium yang cantik */
+    background-color: #A076F9; 
+    border: none; 
+    color: #fff; 
+    text-decoration: none; 
+    cursor: pointer; 
+} 
+input[type=submit]:hover{ 
+    /* Warna hover sedikit lebih gelap */
+    background-color: #8B5FDB; 
+    font-weight: bold; 
+} 
+header{ 
+    /* Diubah ke warna ungu medium yang cantik */
+    background: #A076F9; 
+    color: #fff; 
+    padding: 15px 20px; 
+    font-size: 20px; 
+} 
+aside{ 
+    flex: 20%; 
+    /* Diubah dari hitam ke warna plum/ungu tua yang soft */
+    background: #4F3A65; 
+} 
+section.main{ 
+    flex:80%; 
+    background: #fff; /* Tetap putih untuk konten utama */
+    min-height: 530px ; 
+    padding: 15px 20px; 
+    flex-grow: 1; 
+} 
+footer{ 
+    /* Diubah dari abu-abu ke ungu muda */
+    background: #DCD0FF; 
+    color: #4F3A65; /* Teks ungu tua agar kontras */
+    padding: 20px; 
+    text-align: center; 
+} 
+@media (max-width: 700px){ 
+    .container{ 
+        flex-direction: column; 
+    } 
+} 
+.menu{ 
+    padding: 0; 
+} 
+.menu li{ 
+    /* Border diubah agar serasi dengan sidebar ungu tua */
+    border-bottom: 1px dotted #8B5FDB; 
+} 
+.menu a{ 
+    display: block; 
+    padding: 20px 20px; 
+    list-style: none; 
+    color: #fff; /* Teks tetap putih agar kontras di sidebar */
+    text-decoration: none; 
+} 
+.menu a:hover{ 
+    /* Hover diubah ke warna ungu yang sedikit lebih terang dari sidebar */
+    background: #6A528A; 
+}
